@@ -1,0 +1,16 @@
+[package]
+name = "github.com/fmtlib/fmt"
+version = "12.1.0"
+edition = "2023"
+description = "A modern formatting library for C++"
+authors = ["Victor Zverovich"]
+license = "MIT"
+
+[toolchain]
+compiler = "clang"
+cxx_standard = "20"
+
+[build]
+type = "static-lib"
+include_dirs = ["include"]
+exclude = ["fmt.cc", "fmt-c.cc"]
