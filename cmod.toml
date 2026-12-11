@@ -32,6 +32,11 @@ include_dirs = []
 extra_flags = []
 sources = []
 exclude = []
+# fmt's headers require /utf-8 with MSVC, in fmt's compiles and in those of
+# everything that includes them, as fmt's CMake build passes it (PUBLIC).
+# cmod gives it to MSVC only, and reads it from 0.1.0-alpha.15 (ADR 0008);
+# earlier versions ignore it.
+public_flags = ["/utf-8"]
 
 [target]
 
